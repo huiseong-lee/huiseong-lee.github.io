@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huiseong Lee</title>
+<meta name="description" content="Huiseong Lee — neural rendering and 3D reconstruction.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <!-- ===================== Profile ===================== -->
+  <aside>
+    <div class="avatar"><span>HL</span><img src="assets/profile.jpg" alt="Huiseong Lee" onerror="this.remove()"></div>
+    <p class="role">Incoming M.S. Student at UNIST</p>
+    <h1>Huiseong Lee</h1>
+    <p class="tagline">Turning the real world into usable 3D content.</p>
+    <ul class="links">
+      <li><a href="mailto:huiseonglee.cg@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>huiseonglee.cg@gmail.com</a></li>
+      <li><a href="https://github.com/huiseong-lee"><svg viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.56-.29-5.25-1.28-5.25-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.39-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a></li>
+      <!--
+      <li><a href="https://scholar.google.com/citations?user=XXXX"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 1 9l11 7 9-5.73V17h2V9L12 2Zm-6 11.18v3.5C6 18.5 8.7 20 12 20s6-1.5 6-3.32v-3.5l-6 3.82-6-3.82Z"/></svg>Google Scholar</a></li>
+      <li><a href="assets/CV.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9l-6-6Z"/><path d="M14 3v6h6"/></svg>CV</a></li>
+      -->
+    </ul>
+  </aside>
+
+  <!-- ===================== Content ===================== -->
+  <main>
+
+    <section id="about">
+      <div class="sec-head"><span class="sec-num">01</span><h2>About</h2></div>
+      <p>I am an incoming M.S. student at the Graduate School of Artificial Intelligence, UNIST, starting in March 2027, and currently a research intern at the <a href="https://unist.info/">3D Vision and Robotics Laboratory</a>, UNIST. I received my B.S. in Computer Science and Engineering from Chungnam National University, where I worked as an undergraduate researcher at the <a href="https://sites.google.com/view/vclab-cnu/home">Visual Computing Laboratory</a> with Prof. Hyungki Kim.</p>
+      <p>My research interests lie in:</p>
+      <ul class="interests">
+        <li>Computer Graphics</li>
+        <li>Neural Rendering</li>
+        <li>3D Scene Reconstruction</li>
+        <li>3D Mesh Generation</li>
+        <li>2D Texture Generation</li>
+        <li>Simulation and Animation</li>
+      </ul>
+    </section>
+
+    <section id="news">
+      <div class="sec-head"><span class="sec-num">02</span><h2>News</h2></div>
+      <ul class="news">
+        <li><time>03-2027</time><span>Joining the Graduate School of AI at <b>UNIST</b> as an M.S. student.</span></li>
+        <li><time>10-2026</time><span><a href="#rige-gs">RIGE-GS</a> accepted to <b>WACV 2027</b>.</span></li>
+        <li><time>06-2026</time><span>Joined the 3D Vision and Robotics Laboratory at <b>UNIST</b> as a research intern.</span></li>
+        <li><time>02-2026</time><span>Graduated from Chungnam National University (B.S. in CSE).</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <div class="sec-head"><span class="sec-num">03</span><h2>Publications</h2></div>
+      <article class="pub" id="rige-gs">
+        <div class="thumb"><img src="assets/rige_gs.png" alt="" onerror="this.remove()"></div>
+        <div>
+          <span class="venue">WACV 2027</span>
+          <h3><a href="#">RIGE-GS: Rendering-Free Information Gain for Equirectangular Gaussian Splatting</a></h3>
+          <div class="authors"><b>Huiseong Lee</b>, Hyungki Kim</div>
+          <p class="abstract">A rendering-free next-best-view method for equirectangular 3DGS. We derive a closed-form, distortion-bias-free criterion that approximates expected information gain, reducing view selection time from seconds to milliseconds while improving reconstruction quality.</p>
+          <div class="pub-links"><a href="#">Paper</a><a href="#">Project</a><a href="#">Code</a></div><details class="bib"><summary>BibTeX</summary>
+<pre>@inproceedings{lee2027rigegs,
+  title     = {RIGE-GS: Rendering-Free Information Gain for
+               Equirectangular Gaussian Splatting},
+  author    = {Huiseong, Lee and Hyungki, Kim},
+  booktitle = {Proceedings of the IEEE/CVF Winter Conference on
+               Applications of Computer Vision (WACV)},
+  year      = {2027}
+}</pre>
+          </details>
+        </div>
+      </article>
+
+    </section>
+
+    <section id="experience">
+      <div class="sec-head"><span class="sec-num">04</span><h2>Experience</h2></div>
+      <ul class="timeline">
+        <li><span class="what"><a href="https://unist.info/">3D Vision and Robotics Laboratory</a>, UNIST</span><time>06-2026 — 02-2027</time><span class="sub">Research Intern</span></li>
+        <li><span class="what"><a href="https://sites.google.com/view/vclab-cnu/home">Visual Computing Laboratory</a>, Chungnam National University</span><time>12-2024 — 02-2026</time><span class="sub">Undergraduate Researcher · Advisor: Prof. Hyungki Kim</span></li>
+        <li><span class="what">Daejeon Transportation Corporation</span><time>07-2025 — 08-2025</time><span class="sub">Short-term Intern, Digital Information Team</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <div class="sec-head"><span class="sec-num">05</span><h2>Education</h2></div>
+      <ul class="timeline">
+        <li><span class="what">Ulsan National Institute of Science and Technology (UNIST)</span><time>03-2027 —</time><span class="sub">M.S. in Artificial Intelligence</span></li>
+        <li><span class="what">Chungnam National University</span><time>03-2020 — 02-2026</time><span class="sub">B.S. in Computer Science and Engineering</span></li>
+      </ul>
+    </section>
+
+<footer>
+  <p>Thanks for visiting! Feel free to reach out for research discussions or collaboration.</p>
+  <p>© 2026 Huiseong Lee</p>
+</footer>
+  </main>
+</div>
+</body>
+</html>
